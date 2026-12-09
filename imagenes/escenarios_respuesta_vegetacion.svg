@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1080 494 215 176" width="645" height="528">
+<defs>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#C00000"/></marker>
+  <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 1L10 5L0 9Z" fill="#0000CC"/></marker>
+  <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L10 5L0 9Z" fill="#000"/></marker>
+  <marker id="as" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#888780"/></marker>
+  <marker id="ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1.5L9 5L1 8.5" fill="none" stroke="#000" stroke-width="1.4"/></marker>
+</defs>
+<rect x="1080" y="494" width="205" height="180" fill="#FFFFFF"/>
+<g id="g3_ejes"><path fill="none" stroke="#000" stroke-width="1.2" d="M1112 504 V640 H1256" marker-start="url(#ae)" marker-end="url(#ae)"/><text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#000" x="1106" y="579.9" text-anchor="end">Bv</text><text font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#000" x="1181.0" y="660.9" text-anchor="middle">t</text></g>
+<g id="g3_recta"><path fill="none" stroke-width="2.5" stroke-linecap="round" stroke="#C8C8C8" d="M1118 634 L1244 520"/></g>
+<g id="g3_sub"><path fill="none" stroke-width="2.5" stroke-linecap="round" stroke="#C00000" d="M1118 634 C1140 590 1158 578 1178 578 C1198 578 1212 590 1230 612"/></g>
+<text id="g3_sub_t" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" x="1236" y="611.55" fill="#C00000" font-weight="700" style="font-size:11px"><tspan>Hambre</tspan><tspan x="1236" dy="12">oculta</tspan></text>
+<g id="g3_asint"><path fill="none" stroke-width="2.5" stroke-linecap="round" stroke="#0000FF" d="M1118 634 C1158 575 1185 565 1244 563"/></g>
+<text id="g3_asint_t" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" x="1248" y="567.55" fill="#0000FF" font-weight="700">LPN</text>
+</svg>
