@@ -6,7 +6,7 @@
 > + **_Autor_**: Curro Bonet-García (fjbonet@uco.es)
 > + **Duración**: 1,5 horas de trabajo en clase.
 
-![portada](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2025_2026/imagenes/portada.png)
+![portada](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/portada.png)
 
 [TOC]
 
@@ -31,7 +31,24 @@ Así pues, los objetivos principales disciplinares de esta actividad son:
 Para lograr los objetivos anteriores procedemos analizando separadamente el efecto del aumento del CO₂ en sistemas terrestres.
 
 
+
+
 ## 1 Planteamiento: cómo representar el sistema
+
+Durante la explicación que se describe en las siguientes secciones se usa una animación que se puede ver a continuación. Para visualizarla correctamente tendrás que pulsar el botón rojo que se muestra en la pantalla:
+
+
+
+<div style="position:relative; width:100%; aspect-ratio:16/9; border:1px solid #ccc;">
+  <iframe src="https://raw.githack.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/2026_2027/presentacion/animacion.html"
+          style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+          allow="fullscreen" allowfullscreen
+          title="Efecto del aumento de CO₂ en el funcionamiento de los ecosistemas"></iframe>
+</div>
+
+[Abrir la animación a pantalla completa](https://raw.githack.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/2026_2027/presentacion/animacion.html)
+
+
 
 Hasta ahora hemos estudiado la producción primaria y la secundaria, y hemos visto cómo la materia y la energía fluyen a través de las redes tróficas. Con esas herramientas podemos abordar una pregunta con consecuencias muy directas para nuestro futuro: ¿qué le ocurre a la producción primaria de los ecosistemas terrestres si aumenta la concentración de CO₂ en la atmósfera? Es una cuestión que hoy ocupa a buena parte de la investigación ecológica. Su respuesta, como veremos, no es sencilla. Por eso conviene empezar eligiendo una forma de representar el sistema que nos permita razonar sobre él paso a paso.
 
@@ -39,7 +56,7 @@ Para ello utilizaremos un diagrama de compartimentos. Cada compartimento represe
 
 Los compartimentos están unidos por **flujos**, que representamos mediante flechas con una especie de llave de paso. Los flujos indican el paso de carbono (o de otro elemento) de un compartimento a otro. Por ejemplo, la fotosíntesis traslada carbono de la atmósfera a la vegetación. Además de los flujos, el diagrama incluye **enlaces causales**: flechas más finas, con un signo más o menos, que indican que el nivel de un compartimento estimula o frena un flujo. Dicho de otra forma, los flujos mueven materia y los enlaces causales transmiten influencia.
 
-![compartimentos](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/compartimentos_atm_veg.svg)
+![compartimentos](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/compartimentos_atm_veg.png)
 
 A lo largo del tema iremos añadiendo compartimentos a este esquema. Al principio solo tendremos la atmósfera y la vegetación. Después incorporaremos el carbono y el nitrógeno del suelo, el nitrógeno de la vegetación, los herbívoros y, por último, los descomponedores. Cada nuevo compartimento introduce relaciones que matizan la respuesta inicial. De esta forma, el diagrama nos permitirá ver cómo una pregunta aparentemente simple se va complicando a medida que tenemos en cuenta más piezas del sistema.
 
@@ -79,7 +96,7 @@ En segundo lugar, hay ecosistemas en los que otro factor es mucho más restricti
 
 Por último, en muchos bosques templados varios factores son limitantes a la vez. En ellos cabe esperar una respuesta intermedia, más moderada que en la selva tropical.
 
-![respuesta_x_ecosistema](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/respuesta_co2_segun_ecosistema.svg)
+![respuesta_x_ecosistema](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/respuesta_co2_segun_ecosistema.png)
 
 La conclusión de este apartado es que la respuesta de un ecosistema al aumento de CO₂ depende de la disponibilidad relativa de los demás recursos en ese ecosistema concreto. No hay una respuesta única: la respuesta varía en el espacio. Ahora bien, incluso donde el CO₂ es limitante, cabe preguntarse si esa respuesta se mantiene a lo largo del tiempo. Esa pregunta, que nos lleva a estudiar cómo de consistente es la respuesta de los sistemas ecológicos a este estímulo, es el objeto del siguiente apartado.
 
@@ -93,7 +110,7 @@ A los compartimentos de la atmósfera y la vegetación añadimos tres más: el c
 
 Estos compartimentos están unidos por varios flujos. El nitrógeno pasa del suelo a la vegetación mediante la **absorción**, que las plantas realizan a través de sus raíces con la ayuda de hongos micorrícicos y de bacterias fijadoras de nitrógeno. El carbono y el nitrógeno vuelven de la vegetación al suelo mediante la **descomposición**: los restos orgánicos caen al suelo y se descomponen, fundamentalmente gracias a la actividad de los hongos. Por último, el carbono regresa del suelo y de la vegetación a la atmósfera mediante la **respiración**.
 
-![suelo](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/compartimentos_c_n_suelo.svg)
+![suelo](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/compartimentos_c_n_suelo.png)
 
 ### 4.2 Más biomasa, más demanda de nitrógeno
 
@@ -105,7 +122,7 @@ El resultado es una competencia creciente por el nitrógeno del suelo entre las 
 
 La limitación progresiva del nitrógeno cambia la forma de la gráfica que dibujamos al principio. La cantidad de carbono en la vegetación ya no aumenta indefinidamente en línea recta, sino que se acerca a una asíntota impuesta por la escasez de nitrógeno. Una vez que el nitrógeno es limitante, aunque el CO₂ siga aumentando, la producción vegetal se estabiliza, porque las plantas no pueden crecer más sin nitrógeno adicional.
 
-![lpn](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/limitacion_progresiva_n.svg)
+![lpn](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/limitacion_progresiva_n.png)
 
 El mensaje clave de este apartado es que el factor limitante de un sistema puede cambiar con el tiempo. Lo que hoy no limita puede hacerlo mañana como consecuencia de los propios cambios que provoca el estímulo inicial.
 
@@ -129,7 +146,7 @@ Las plantas, en cambio, por sus características metabólicas y fisiológicas, t
 
 Este cambio en la composición de las plantas tiene consecuencias importantes para los animales. Imaginemos tres orugas que se alimentan de tres plantas distintas. La primera come una planta crecida sin exceso de CO₂: se alimenta, crece, se reproduce y vive su vida de herbívoro sin mayores problemas. La segunda come una planta con una relación C:N más alta. Para alcanzar los niveles de nitrógeno que su organismo necesita, debe comer más cantidad de biomasa vegetal, aunque con ello ingiera más carbono del que le hace falta. La tercera oruga se alimenta de una planta todavía más pobre en nitrógeno, de modo que tiene que consumir mucha más biomasa.
 
-![hambre_oculta](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/hambre_oculta_orugas.svg)
+![hambre_oculta](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/hambre_oculta_orugas.png)
 
 Este proceso se denomina **hambre oculta**. Es la forma que tiene el herbívoro de compensar el déficit de nitrógeno en un mundo enriquecido en carbono: comer más. Como consecuencia, en un escenario con más CO₂ la herbivoría aumenta mucho. Para los herbívoros esto supone un problema metabólico, porque el gasto energético crece (necesitan buscar y procesar más alimento) mientras que la calidad nutricional de lo que comen disminuye. Se trata, por tanto, de un factor de estrés para sus poblaciones.
 
@@ -153,7 +170,7 @@ En el segundo escenario, la producción crece al principio, pero se estabiliza e
 
 En el tercer escenario, al aumento inicial le sigue una disminución. A medio o largo plazo, la combinación de la limitación progresiva del nitrógeno y del aumento de la herbivoría por el hambre oculta hace que la biomasa vegetal baje hasta niveles cercanos a los originales, o incluso por debajo de ellos. Esto implica que la vegetación retira de la atmósfera mucho menos carbono del que cabía esperar, porque los herbívoros consumen una parte mayor de la biomasa producida.
 
-![respuestas_vgetacion](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/heads/main/imagenes/escenarios_respuesta_vegetacion.svg)
+![respuestas_vgetacion](https://raw.githubusercontent.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/refs/tags/2026_2027/imagenes/escenarios_respuesta_vegetacion.png)
 
 ## 7 El papel de la descomposición: el suelo, de sumidero a fuente de carbono
 
@@ -207,7 +224,11 @@ Por último, conviene señalar los límites de lo expuesto. Muchos de los detall
 
 ****
 
-[Aquí](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/archive/refs/tags/2025_2026.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+[Aquí](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/archive/refs/tags/2026_2027.zip) puedes descargar un archivo .zip que contiene este guión en formato html y todo el material que incluye.
+
+****
+[Aquí](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/blob/2026_2027/notas_imparticion_A_efecto_aumento_co2_funcionamiento_ccaa.md) puedes ver las notas que tomó el profesor una vez que se impartió la clase.
+
 
 ****
 Haz click [aquí](https://github.com/aprendiendo-cosas/A_efecto_aumento_co2_funcionamiento_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.

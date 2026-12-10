@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Efecto del aumento de CO₂ en el funcionamiento de los ecosistemas</title>
-<!-- ANIMACIÓN completa (9 dic 2026), en dos mitades, con el C de cada compartimento sobre su N (izquierda: materia; derecha: voz). Se abre en el fotograma final; con #inicio en la URL empieza por el clic 1.0. Escaleta: escaleta_animacion.md (misma carpeta).
+<!-- ANIMACIÓN completa (9 dic 2026), en dos mitades, con el C de cada compartimento sobre su N (izquierda: materia; derecha: voz). Se abre en el clic 1.0; con #final en la URL se abre en el último fotograma. Escaleta: escaleta_animacion.md (misma carpeta).
      Clic, →, espacio: avanzar · clic derecho, ←: retroceder · Inicio/Fin · F: pantalla completa -->
 <style>
   html, body { margin: 0; height: 100%; background: #FFFFFF; overflow: hidden; }
@@ -432,7 +432,7 @@
   document.addEventListener('contextmenu', function (ev) { ev.preventDefault(); ir(actual - 1); });
 
   window.__animacion = { ir: ir, total: PASOS.length };
-  ir(location.hash === '#inicio' ? 0 : PASOS.length - 1);
+  ir(location.hash === '#final' ? PASOS.length - 1 : 0);
 })();
 </script>
 </body>
